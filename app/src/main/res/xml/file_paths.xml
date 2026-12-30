@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="models" path="models/" />
+    <files-path name="workspace" path="workspace/" />
+    <cache-path name="cache" path="." />
+    <external-path name="external" path="." />
+</paths>

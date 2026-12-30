@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Elitegents</string>
+    <string name="accessibility_service_label">Elitegents Agent Control</string>
+    <string name="accessibility_service_description">Allows your authorized Elitegents AI agents to inspect on-screen UI elements, tap buttons, enter text, scroll, and complete multi-step tasks across apps.</string>
+    <string name="notification_listener_label">Elitegents Notification Assistant</string>
+    <string name="notification_channel_agents">Active Agents</string>
+    <string name="notification_channel_agents_desc">Persistent status, live progress, and stop controls for running agents</string>
+    <string name="notification_channel_alerts">Agent Confirmations &amp; Alerts</string>
+    <string name="notification_channel_alerts_desc">Approvals required before complex, sensitive, or destructive actions</string>
+</resources>
